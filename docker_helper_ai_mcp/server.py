@@ -2,7 +2,7 @@
 Docker Helper AI MCP Server — Docker tools."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import re
 import time
